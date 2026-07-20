@@ -1,0 +1,51 @@
+# Build output
+/build/
+/build-*/
+/cmake-build-*/
+
+# C and C++ compilation artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+*.out
+
+# CMake and Ninja caches
+CMakeCache.txt
+CMakeFiles/
+CTestTestfile.cmake
+cmake_install.cmake
+install_manifest.txt
+build.ninja
+.ninja_deps
+.ninja_log
+
+# Debuggers and coverage
+*.gdb
+gmon.out
+*.gcda
+*.gcno
+*.gcov
+*.profraw
+*.profdata
+coverage/
+
+# Editors and local settings
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.code-workspace
+
+# Temporary and operating-system files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
