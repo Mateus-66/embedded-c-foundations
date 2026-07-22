@@ -1,25 +1,52 @@
-# Fundamentals
+# Build and Output
 
 ## Objective
 
-Establish confidence with the C compilation model and basic program data.
+Learn the minimum structure of a C program and understand the manual compilation process.
 
-## Concepts to study
+## Concepts
 
-Types, variables, expressions, input/output, conversions, and compiler diagnostics.
+- Source files
+- Header inclusion
+- The `main` function
+- Standard output
+- Process exit status
+- Compiler warnings
 
-## Prerequisites
+## Expected output
+
+```text
+Embedded C Foundations
+Student: Mateus Vitor Fagundes Ferreira
+Goal: Learn C for electronics and embedded systems
+```
+
+## Status
+
+In progress
+
+## Module index
+
+### Prerequisites
 
 Basic command-line use and a configured compiler.
 
-## Planned exercise types
+### Recommended order
 
-Value transformations, unit conversions, and careful handling of basic input.
+Work through the numbered exercises sequentially. Review an exercise before
+marking it completed.
 
-## Advancement criteria
+### Exercises and progress
 
-Compile simple programs without warnings and explain their data flow.
-
-## Exercises
-
-Not started.
+| Exercise | Status |
+| --- | --- |
+| 01-build-and-output | In progress |
+| 02-ohms-law | In progress |
+| 03-variables-and-types | Not started |
+| 04-electrical-power | Not started |
+| 05-temperature-conversion | Not started |
+| 06-formatted-output | Not started |
+| 07-user-input | Not started |
+| 08-type-sizes-and-limits | Not started |
+| 09-adc-voltage-scaling | Not started |
+| 10-fundamentals-challenge | Not started |

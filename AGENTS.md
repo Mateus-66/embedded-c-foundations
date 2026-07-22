@@ -10,3 +10,9 @@ This repository is a learning workspace. Keep the student in control of each sol
 - Use C17, strict warnings, defined behavior, and no unnecessary dependencies.
 - Do not create commits or push changes without explicit authorization.
 - Do not implement `thermal-controller-fsm` before its prerequisite fundamentals are complete.
+- Keep each exercise entry point directly in `exercise-name/main.c`.
+- Let the build task create `exercise-name/build/` automatically; do not version build artifacts.
+- Put the complete exercise statement in the opening comment of `main.c`; an individual README is not required.
+- AI may create educational scaffolds and statements, but may not solve exercises or replace student code.
+- Give graduated hints and explain errors before suggesting corrections.
+- Review an exercise before marking it completed.

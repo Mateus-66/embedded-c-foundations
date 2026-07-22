@@ -2,24 +2,27 @@
 
 ## Objective
 
-Process ordered data while respecting storage boundaries.
-
-## Concepts to study
-
-Array indexing, iteration, character arrays, null termination, and bounds.
+Build the concepts in this module through small, student-implemented C exercises.
 
 ## Prerequisites
 
 Functions.
 
-## Planned exercise types
+## Concepts
 
-Sequence analysis, textual input inspection, and bounded searches.
+Follow the exercises in order. Each opening comment identifies the specific concepts, requirements, expected behavior, and restrictions.
 
-## Advancement criteria
+## Recommended order
 
-Explain indexing limits and safely handle empty or maximum-length data.
+Work through the numbered exercises sequentially. Review an exercise before changing its status.
 
-## Exercises
+## Exercises and progress
 
-Not started.
+| Exercise | Status |
+| --- | --- |
+| 01-sensor-array-average | Not started |
+| 02-minimum-and-maximum | Not started |
+| 03-moving-average-window | Not started |
+| 04-character-array-basics | Not started |
+| 05-command-comparison | Not started |
+| 06-arrays-and-strings-challenge | Not started |

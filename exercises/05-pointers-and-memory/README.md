@@ -2,24 +2,27 @@
 
 ## Objective
 
-Understand indirection, object lifetime, and responsibility for memory.
-
-## Concepts to study
-
-Addresses, pointer parameters, allocation, release, aliasing, and ownership.
+Build the concepts in this module through small, student-implemented C exercises.
 
 ## Prerequisites
 
 Arrays and strings.
 
-## Planned exercise types
+## Concepts
 
-In-place updates, dynamically sized data, and lifetime analysis.
+Follow the exercises in order. Each opening comment identifies the specific concepts, requirements, expected behavior, and restrictions.
 
-## Advancement criteria
+## Recommended order
 
-Justify each pointer's validity and each allocation's release path.
+Work through the numbered exercises sequentially. Review an exercise before changing its status.
 
-## Exercises
+## Exercises and progress
 
-Not started.
+| Exercise | Status |
+| --- | --- |
+| 01-pointer-basics | Not started |
+| 02-swap-values | Not started |
+| 03-array-through-pointer | Not started |
+| 04-output-parameters | Not started |
+| 05-dynamic-sample-buffer | Not started |
+| 06-pointers-and-memory-challenge | Not started |

@@ -2,24 +2,27 @@
 
 ## Objective
 
-Split programs into focused, testable units of behavior.
-
-## Concepts to study
-
-Function declarations, parameters, return values, scope, and contracts.
+Build the concepts in this module through small, student-implemented C exercises.
 
 ## Prerequisites
 
 Control flow.
 
-## Planned exercise types
+## Concepts
 
-Calculation helpers, validation routines, and decomposition of earlier logic.
+Follow the exercises in order. Each opening comment identifies the specific concepts, requirements, expected behavior, and restrictions.
 
-## Advancement criteria
+## Recommended order
 
-Define clear interfaces and avoid duplicated logic.
+Work through the numbered exercises sequentially. Review an exercise before changing its status.
 
-## Exercises
+## Exercises and progress
 
-Not started.
+| Exercise | Status |
+| --- | --- |
+| 01-function-basics | Not started |
+| 02-ohms-law-functions | Not started |
+| 03-unit-conversion-functions | Not started |
+| 04-output-parameters-preview | Not started |
+| 05-status-return-codes | Not started |
+| 06-functions-challenge | Not started |

@@ -2,24 +2,28 @@
 
 ## Objective
 
-Model compact flags and hardware-style register operations safely.
-
-## Concepts to study
-
-Binary representation, masks, shifts, bit fields, and simulated registers.
+Build the concepts in this module through small, student-implemented C exercises.
 
 ## Prerequisites
 
 Structs and enums.
 
-## Planned exercise types
+## Concepts
 
-Flag decoding, register updates, and validation of bit-level interfaces.
+Follow the exercises in order. Each opening comment identifies the specific concepts, requirements, expected behavior, and restrictions.
 
-## Advancement criteria
+## Recommended order
 
-Document each bit's meaning and avoid unsafe shifts or unintended changes.
+Work through the numbered exercises sequentially. Review an exercise before changing its status.
 
-## Exercises
+## Exercises and progress
 
-Not started.
+| Exercise | Status |
+| --- | --- |
+| 01-binary-and-hex-output | Not started |
+| 02-bit-mask-basics | Not started |
+| 03-set-clear-toggle | Not started |
+| 04-register-field-extraction | Not started |
+| 05-status-flags | Not started |
+| 06-adc-register-simulation | Not started |
+| 07-bitwise-challenge | Not started |

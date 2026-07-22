@@ -2,24 +2,26 @@
 
 ## Objective
 
-Choose and preserve data organizations appropriate to constrained systems.
-
-## Concepts to study
-
-Stacks, queues, linked representations, invariants, and complexity.
+Build the concepts in this module through small, student-implemented C exercises.
 
 ## Prerequisites
 
 Pointers and memory.
 
-## Planned exercise types
+## Concepts
 
-Bounded collections, queue semantics, and operation-cost comparisons.
+Follow the exercises in order. Each opening comment identifies the specific concepts, requirements, expected behavior, and restrictions.
 
-## Advancement criteria
+## Recommended order
 
-Maintain invariants, handle empty/full cases, and explain complexity.
+Work through the numbered exercises sequentially. Review an exercise before changing its status.
 
-## Exercises
+## Exercises and progress
 
-Not started.
+| Exercise | Status |
+| --- | --- |
+| 01-fixed-stack | Not started |
+| 02-fixed-queue | Not started |
+| 03-circular-buffer | Not started |
+| 04-linked-list-basics | Not started |
+| 05-data-structures-challenge | Not started |

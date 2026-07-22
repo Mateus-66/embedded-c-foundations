@@ -2,24 +2,26 @@
 
 ## Objective
 
-Create readable models for related data and finite categories.
-
-## Concepts to study
-
-Structures, enumerations, initialization, tagged states, and invariants.
+Build the concepts in this module through small, student-implemented C exercises.
 
 ## Prerequisites
 
 Pointers and memory.
 
-## Planned exercise types
+## Concepts
 
-Sensor records, configuration models, and explicit state representations.
+Follow the exercises in order. Each opening comment identifies the specific concepts, requirements, expected behavior, and restrictions.
 
-## Advancement criteria
+## Recommended order
 
-Select types that make invalid states harder to represent.
+Work through the numbered exercises sequentially. Review an exercise before changing its status.
 
-## Exercises
+## Exercises and progress
 
-Not started.
+| Exercise | Status |
+| --- | --- |
+| 01-sensor-struct | Not started |
+| 02-operating-state-enum | Not started |
+| 03-array-of-measurements | Not started |
+| 04-controller-configuration | Not started |
+| 05-structs-and-enums-challenge | Not started |

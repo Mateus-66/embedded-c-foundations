@@ -1,6 +1,6 @@
 # Exercise Workflow
 
-For each future exercise:
+For each exercise:
 
 1. Read the statement.
 2. Identify inputs and outputs.
@@ -10,19 +10,21 @@ For each future exercise:
 6. Compile with warnings enabled.
 7. Test manually.
 8. Debug unexpected behavior.
-9. Add automated tests.
-10. Document complexity and lessons learned.
-11. Review before committing.
+9. Review the exercise before marking it completed.
+10. Document complexity and lessons learned when that is part of the exercise.
 
-Use this future structure when an exercise is introduced:
+Use this structure for a simple exercise:
 
 ```text
 exercise-name/
-├── README.md
-├── src/
-│   └── main.c
-└── tests/
-    └── test_main.c
+└── main.c
 ```
 
-No exercise is created by this scaffold; the layout documents the intended workflow only.
+The build task creates `exercise-name/build/` automatically and writes `main.exe` there.
+Build outputs stay ignored by Git. The complete statement, requirements, restrictions,
+and TODOs belong in the opening comment of `main.c`; an individual README is not required.
+
+AI may create scaffolds and educational statements, but must not solve an exercise,
+replace student code, or mark work complete automatically. Give hints gradually,
+explain compilation errors before proposing a correction, and review each exercise
+before marking it completed.
