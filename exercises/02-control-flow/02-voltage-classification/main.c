@@ -38,8 +38,34 @@
 
 int main(void)
 {
-    /* TODO: student implementation. */
+    double voltage;
+    const double threshold = 3.3;   // Limiter
+    char extra; // Variable to check for extra input
 
+    printf("Enter a voltage: ");
+    scanf("%lf", &voltage);
+    
+    
+        if (scanf(" %lf %c", &voltage, &extra) != 1)
+            {
+                printf("Invalid input. Enter only one numeric value.\n");
+                return 1;
+            }
+
+    printf("Threshold: %.2f V\n", threshold);    
+        if (voltage < threshold)
+            {
+                printf("%.2f low voltage.\n", voltage);
+            }
+            else if (voltage == threshold)
+            {
+                printf("%.2f normal voltage.\n", voltage);
+            }
+            else
+            {
+                printf("%.2f high voltage.\n", voltage);
+            }
+        
     return 0;
 }
 

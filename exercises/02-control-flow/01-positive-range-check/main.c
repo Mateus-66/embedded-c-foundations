@@ -38,7 +38,22 @@
 
 int main(void)
 {
-    /* TODO: student implementation. */
+    double quantity;
+    printf("Enter a quantity: ");
+    scanf("%lf", &quantity);
+
+    if (quantity > 0)
+    {
+        printf("%.2f positive.\n", quantity);
+    }
+    else if (quantity < 0)
+    {
+        printf("%.2f negative.\n", quantity);
+    }
+    else
+    {
+        printf("%.2f zero.\n", quantity);
+    }
 
     return 0;
 }
